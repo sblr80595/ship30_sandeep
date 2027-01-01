@@ -1,0 +1,8 @@
+{
+  "username": "sblr80595",
+  "runtime": "python",
+  "install": "pip install -r requirements.txt",
+  "days": {
+    "1": { "ask": "python ask.py" }
+  }
+}
