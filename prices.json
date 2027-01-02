@@ -1,0 +1,6 @@
+{
+  "models": {
+    "small": { "input_per_mtok": 0.10, "output_per_mtok": 0.50 },
+    "large": { "input_per_mtok": 2.00, "output_per_mtok": 10.00 }
+  }
+}

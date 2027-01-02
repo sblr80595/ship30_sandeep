@@ -3,6 +3,7 @@
   "runtime": "python",
   "install": "pip install -r requirements.txt",
   "days": {
-    "1": { "ask": "python ask.py" }
+    "1": { "ask": "python ask.py" },
+    "2": { "budget": "python budget.py" }
   }
 }

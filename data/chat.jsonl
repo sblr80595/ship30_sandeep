@@ -1,0 +1,12 @@
+{"role": "system", "content": "You are a patient tutor who explains programming ideas with short examples."}
+{"role": "user", "content": "What is the difference between a list and a tuple in Python? I keep mixing them up when I read other people's code."}
+{"role": "assistant", "content": "A list is mutable: you can add, remove or change items after you create it. A tuple is immutable: once it exists, its items stay fixed. Use a list for a collection that grows, like lines read from a file. Use a tuple for a fixed record, like a (latitude, longitude) pair."}
+{"role": "user", "content": "So why would I ever pick a tuple if a list can do everything a tuple can?"}
+{"role": "assistant", "content": "Because fixed is useful. A tuple can be a dictionary key and a list cannot, since keys must not change. Tuples also signal intent: a reader knows the shape will not change halfway through the function. They are slightly faster to create too, though that rarely matters."}
+{"role": "user", "content": "Got it. Now explain list comprehensions. My teammate writes them everywhere and I find them hard to read."}
+{"role": "assistant", "content": "A list comprehension builds a list from a loop in one expression. [n * n for n in nums if n > 0] means: for each n in nums, keep it if it is positive, and put n * n in the new list. It is the same as a four-line for loop with an append. Keep them short. If you need nested loops or more than one condition, a normal loop is easier to read."}
+{"role": "user", "content": "What about dictionary comprehensions? Same idea?"}
+{"role": "assistant", "content": "Same idea with a key and a value. {name: len(name) for name in names} maps each name to its length. You can add a filter at the end, just like a list comprehension."}
+{"role": "user", "content": "Can you show me a generator expression and say when it beats a list comprehension? I heard it saves memory."}
+{"role": "assistant", "content": "Swap the square brackets for round ones: sum(n * n for n in nums). A generator yields one value at a time instead of building the whole list first, so memory stays flat even for millions of items. Use it when you only need to loop over the values once, for example to sum them or write them to a file. Use a list when you need to index into the result or loop over it twice."}
+{"role": "user", "content": "Last one for today: when should I write a class instead of a few functions and a dictionary?"}
